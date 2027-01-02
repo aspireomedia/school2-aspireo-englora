@@ -132,3 +132,24 @@ section{padding:74px 0}
   .price-card--highlight{transform:none}
   .nav__links{display:none}
 }
+
+/* brand logo */
+.pm3-b::before,.pm3-b::after{content:none!important}
+.pm3-lg{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:.62em;line-height:1;white-space:nowrap;vertical-align:middle;text-transform:none;letter-spacing:normal;font-style:normal}
+.pm3-lg .pm3-mk{flex:none;display:block;width:36px;height:36px}
+.pm3-lg.pm3-f .pm3-mk{width:32px;height:32px}
+.pm3-lg .pm3-wd{display:inline-flex!important;flex-direction:column;justify-content:center;gap:.22em;font-size:1em;line-height:1.05;letter-spacing:-.01em}
+.pm3-lg .pm3-wd:not(.pm3-st){flex-direction:row;align-items:baseline;gap:0}.pm3-lg .pm3-wd.pm3-sp{gap:.28em}
+.pm3-lg.pm3-w{font-size:1.2em}
+x-lg,x-wd,x-a,x-b,x-sub,x-ac{font:inherit;color:inherit}
+.pm3-lg .pm3-sub{font-size:.5em;letter-spacing:.17em;text-transform:uppercase;font-weight:600;opacity:.78}
+.pm3-lg .pm3-a{font-weight:700}
+.pm3-s-split .pm3-a{font-weight:700}.pm3-s-split .pm3-b{font-weight:400;color:var(--pm3-ac)}
+.pm3-s-caps .pm3-wd{text-transform:uppercase;letter-spacing:.15em;font-weight:700;font-size:.84em}
+.pm3-s-lower .pm3-wd{text-transform:lowercase;letter-spacing:-.02em;font-weight:700}
+.pm3-s-ital .pm3-wd{font-style:italic;font-weight:500;letter-spacing:0}
+.pm3-s-heavy .pm3-wd{font-weight:800;letter-spacing:-.015em}
+.pm3-s-light .pm3-wd{text-transform:uppercase;letter-spacing:.2em;font-weight:300;font-size:.8em}
+.pm3-s-plain .pm3-wd{font-weight:700}
+.pm3-s-dot .pm3-wd{font-weight:700}.pm3-ac{color:var(--pm3-ac)}
+@media(max-width:560px){.pm3-lg{gap:.5em}.pm3-lg .pm3-mk{width:30px;height:30px}.pm3-lg.pm3-f .pm3-mk{width:28px;height:28px}.pm3-lg .pm3-wd{font-size:.9em}.pm3-s-caps .pm3-wd{font-size:.64em;letter-spacing:.08em}.pm3-s-light .pm3-wd{font-size:.64em;letter-spacing:.1em}.pm3-lg.pm3-f{max-width:100%}.pm3-lg.pm3-f .pm3-wd{white-space:normal;min-width:0}}
